@@ -1,0 +1,147 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #263746;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #173a56;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h2 {
+    font-size: 28px;
+}
+
+/* NAVIGATION MENU */
+
+nav {
+    margin-top: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d6aa62;
+}
+
+/* HOME PAGE */
+
+.hero {
+    background-color: #244b6a;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+.btn {
+    background-color: #d6aa62;
+    color: #173a56;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}*
+
+
+
+
+
+
+/* CONTENT */
+
+.content {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.content h2 {
+    color: #173a56;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #102b41;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}/* Make images fit mobile screens */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobile Responsive Layout */
+@media (max-width: 768px) {
+  header,
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .content {
+    padding: 24px 14px;
+    width: 100%;
+  }
+
+  /* Makes your Academics table scroll sideways instead of overflowing */
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  input,
+  textarea,
+  button {
+    width: 100%;
+    max-width: 100%;
+  }
+}
